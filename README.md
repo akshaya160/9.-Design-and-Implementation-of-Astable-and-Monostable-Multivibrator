@@ -91,7 +91,8 @@ RA=7.2KΩ, RB= 3.6KΩ
   
  <img width="899" height="1599" alt="image" src="https://github.com/user-attachments/assets/dff770ba-500e-4dfb-9b43-d4ca03a94636" />
 
-![Uploading image.png…]()
+<img width="899" height="1599" alt="WhatsApp Image 2026-12-08 at 9 00 11 AM" src="https://github.com/user-attachments/assets/a84bd60a-f20a-4a25-800a-2433b0b37690" />
+
 
 
 
